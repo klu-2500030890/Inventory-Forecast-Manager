@@ -9,7 +9,7 @@ public class CSVReaderUtil {
 
         Map<String, List<Sale>> data = new HashMap<>();
         BufferedReader br = new BufferedReader(new FileReader(fileName));
-        String line = br.readLine(); // skip header
+        String line;// skip header
 
         while ((line = br.readLine()) != null) {
             String[] parts = line.split(",");
