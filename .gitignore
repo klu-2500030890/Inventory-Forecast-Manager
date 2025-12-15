@@ -1,0 +1,7 @@
+/out/
+/.idea/
+*.class
+*.log
+forecast.csv
+salary_report.txt
+untitled.iml
